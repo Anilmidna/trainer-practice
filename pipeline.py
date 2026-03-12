@@ -1,0 +1,13 @@
+# Swiggy Order Data Pipeline
+def extract():
+    print("Pulling orders from Swiggy API...")
+ 
+def transform():
+    print("Cleaning and enriching order data...")
+ 
+def load():
+    print("Writing to Redshift warehouse...")
+ 
+extract()
+transform()
+load()
