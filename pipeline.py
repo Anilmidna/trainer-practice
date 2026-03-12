@@ -21,3 +21,4 @@ def validate():
     print("Checking delivery time outliers...")
 "# branch protection test" 
 "# branch protectionasdf test" 
+"# hotfix: null check" 
