@@ -1,4 +1,4 @@
-# Swiggy Order Data Pipeline
+# Swiggy Order Pipeline — Karan's payment retry fix
 import logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
