@@ -1,0 +1,12 @@
+  .gitignore
+# Python cache
+__pycache__/
+*.pyc
+ 
+# Secrets — NEVER commit these
+.env
+*.env
+ 
+# Large data files
+*.csv
+*.parquet
