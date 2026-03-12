@@ -1,0 +1,14 @@
+  .gitignore
+# Python cache
+__pycache__/
+*.pyc
+ 
+# Secrets — NEVER commit these
+.env
+*.env
+ 
+# Large data files
+*.csv
+*.parquet
+git add .gitignore
+git commit -m "chore: add .gitignore for Python and data files"
