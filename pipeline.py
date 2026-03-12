@@ -1,5 +1,5 @@
   pipeline.py — resolved
-# Swiggy Order Pipeline — Merged: payment retry + validation
+## Last reviewed by: Rohit (Chennai team)
 import logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
